@@ -1,0 +1,5 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+[ -x .venv/bin/python ] || { echo "Run ./scripts/setup-macos.sh first."; exit 1; }
+exec .venv/bin/python -m uvicorn --app-dir backend app.main:app --host 127.0.0.1 --port 8000

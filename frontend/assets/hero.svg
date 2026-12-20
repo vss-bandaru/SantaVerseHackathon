@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 690" role="img" aria-label="Original festive illustration: Santa with presents in an enchanted snowy village">
+<defs>
+ <pattern id="snow" width="46" height="45" patternUnits="userSpaceOnUse"><circle cx="5" cy="7" r="2.3" fill="#fff4de" opacity=".72"/><circle cx="32" cy="29" r="1.4" fill="#fff4de" opacity=".7"/></pattern>
+ <pattern id="stripe" width="40" height="40" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#f3adc1"/><path d="M0 0h12v40H0z" fill="#ea899f"/></pattern>
+ <pattern id="dots" width="33" height="33" patternUnits="userSpaceOnUse"><rect width="33" height="33" fill="#e8b740"/><circle cx="16" cy="16" r="3.5" fill="#fff2d9"/></pattern>
+ <filter id="shadow"><feDropShadow dx="8" dy="10" stdDeviation="1" flood-color="#18342a" flood-opacity=".25"/></filter>
+ <clipPath id="arch"><path d="M45 648V298C45 115 180 23 380 23s335 92 335 275v350z"/></clipPath>
+</defs>
+<g clip-path="url(#arch)">
+<rect x="38" y="10" width="684" height="650" fill="#184b3a"/>
+<circle cx="380" cy="260" r="200" fill="#27634c"/><circle cx="380" cy="260" r="153" fill="#2e7354"/>
+<rect x="40" y="20" width="680" height="630" fill="url(#snow)"/>
+<circle cx="570" cy="105" r="58" fill="#f0c04e"/>
+<circle cx="593" cy="91" r="44" fill="#184b3a"/>
+<g fill="#f1bd48"><path d="M121 112l9 22 22 9-22 9-9 22-9-22-22-9 22-9z"/><path d="M620 252l7 16 16 7-16 7-7 16-7-16-16-7 16-7z"/><path d="M274 63l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="M490 68l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/></g>
+<!-- snow-covered village -->
+<path d="M42 470q80-40 178-5t160-10q110-45 220-2t120 0v205H42z" fill="#dfedda"/>
+<path d="M20 560q100-56 250-26t200 0q160-23 266 20v102H20z" fill="#fff2d9"/>
+<g stroke="#173a2e" stroke-width="5" stroke-linejoin="round">
+ <g transform="translate(64 300)"><path d="M0 100h121v106H0z" fill="#e99ab2"/><path d="m-18 103 78-65 80 65z" fill="#bd3045"/><path d="m-12 96 72-61 73 61-12 8-61-51-60 51z" fill="#fff2d9"/><path d="M49 140h32v66H49z" fill="#184b3a"/><path d="M12 125h24v30H12zm78 0h23v30H90z" fill="#eac04e"/></g>
+ <g transform="translate(561 331) scale(.85)"><path d="M0 100h121v106H0z" fill="#f4c14d"/><path d="m-18 103 78-65 80 65z" fill="#bc3045"/><path d="m-12 96 72-61 73 61-12 8-61-51-60 51z" fill="#fff2d9"/><path d="M49 140h32v66H49z" fill="#184b3a"/><path d="M12 125h24v30H12zm78 0h23v30H90z" fill="#fff2d9"/></g>
+ <g transform="translate(198 332) scale(.78)"><path d="M47 180v55h23v-55" fill="#a46848"/><path d="M58 0 5 85h31L-10 144h35l-35 46h137l-36-46h32L80 85h31z" fill="#347456"/><path d="M58 0 31 43l27-12 27 12zM20 111 49 99l12 11 22-10 29 20 12 24H-10z" fill="#fff2d9"/><circle cx="31" cy="164" r="9" fill="#efb84a"/><circle cx="85" cy="167" r="9" fill="#be3146"/></g>
+ <g transform="translate(653 305) scale(.75)"><path d="M47 180v55h23v-55" fill="#a46848"/><path d="M58 0 5 85h31L-10 144h35l-35 46h137l-36-46h32L80 85h31z" fill="#347456"/><path d="M58 0 31 43l27-12 27 12zM20 111 49 99l12 11 22-10 29 20 12 24H-10z" fill="#fff2d9"/></g>
+</g>
+<!-- Santa, drawn with heavy retro outlines -->
+<g transform="translate(364 312) rotate(-7)" stroke="#202e26" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+ <ellipse cx="15" cy="194" rx="181" ry="24" fill="#adc9b2" stroke="none"/>
+ <path d="M-96 82 Q-135 94-166 129L-146 159Q-105 138-78 129" fill="#bc3045"/>
+ <path d="M104 91Q152 62 162 23l30 12q-9 67-69 91" fill="#bc3045"/>
+ <path d="M156 24q-1-25 21-26 24 1 24 21l-9 16z" fill="#f0be4e"/>
+ <path d="M-170 127q-28 5-23 30 8 23 31 10l16-8z" fill="#f0be4e"/>
+ <path d="M-89 58Q0 16 91 58q23 61 38 143H-122z" fill="#be3045"/>
+ <path d="M-117 163h239l7 38h-251z" fill="#fff2d9"/>
+ <path d="M-117 145h241v22h-241z" fill="#193b30"/>
+ <rect x="-21" y="136" width="45" height="40" rx="5" fill="#f0be4e"/>
+ <rect x="-9" y="147" width="21" height="18" fill="#193b30" stroke="none"/>
+ <path d="M-85-44q-13-52 15-82Q-25-195 78-158q45 13 53 59l-46 37z" fill="#be3045"/>
+ <circle cx="131" cy="-98" r="27" fill="#fff2d9"/>
+ <path d="M-92-63Q0-86 92-63l-2 34Q1-45-92-30z" fill="#fff2d9"/>
+ <path d="M-78-43q-17 12-15 44 1 30 25 44q9 45 69 55 57-3 74-53 31-11 23-45 0-27-20-44z" fill="#fff2d9"/>
+ <ellipse cx="0" cy="-8" rx="70" ry="54" fill="#f1b58f"/>
+ <path d="M-64 16q-30 12-18 36 8 15 30 9Q-41 90 4 97 46 92 60 62q27 6 32-17 1-21-29-29" fill="#fff2d9"/>
+ <path d="M-5 17Q-32-8-61 17q16 26 55 14 30 13 63-14Q22-9-5 17z" fill="#fff2d9"/>
+ <circle cx="0" cy="3" r="14" fill="#ed947f"/>
+ <path d="M-39-13q6-10 13 0M27-13q6-10 13 0" fill="none" stroke-width="5"/>
+ <path d="M-13 44q15 13 33-1" fill="none" stroke-width="4"/>
+ <circle cx="-48" cy="0" r="8" fill="#e68f86" stroke="none"/><circle cx="48" cy="0" r="8" fill="#e68f86" stroke="none"/>
+ <path d="M-103 198v38h74v-38m51 0v38h75v-38" fill="#203e32"/>
+</g>
+<!-- foreground gifts -->
+<g stroke="#1e352c" stroke-width="6" stroke-linejoin="round" filter="url(#shadow)">
+ <g transform="translate(112 490) rotate(-8)"><rect width="150" height="110" rx="5" fill="url(#stripe)"/><rect x="-9" y="-15" width="168" height="38" rx="5" fill="#e99ab2"/><path d="M65-15h21v125H65z" fill="#b92e47"/><path d="M75-15Q12-15 32-55q21-25 43 40 52-58 66-28 9 25-66 28z" fill="#bd3045"/></g>
+ <g transform="translate(523 494) rotate(9)"><rect width="126" height="105" rx="5" fill="url(#dots)"/><rect x="-7" y="-13" width="140" height="32" rx="5" fill="#f1bb45"/><path d="M52-13h22v118H52z" fill="#bd3045"/><path d="M63-13Q10-15 22-43q21-20 41 30 48-42 60-23 15 23-60 23z" fill="#bd3045"/></g>
+ <g transform="translate(273 542) rotate(-3)"><rect width="173" height="90" rx="5" fill="#bf3146"/><rect x="-8" y="-18" width="189" height="31" rx="5" fill="#f2a9c1"/><path d="M75-18h23v108H75z" fill="#f2bd48"/><path d="M87-18Q19-14 44-48q21-22 43 30 58-47 70-22 10 23-70 22z" fill="#f2bd48"/></g>
+</g>
+</g>
+<path d="M45 648V298C45 115 180 23 380 23s335 92 335 275v350z" fill="none" stroke="#173a2e" stroke-width="10"/>
+<path d="M59 634V298C59 124 190 38 380 38s321 86 321 260v336" fill="none" stroke="#ecc04e" stroke-width="3" stroke-dasharray="3 9"/>
+<g fill="#edb83e" stroke="#173a2e" stroke-width="3"><path d="m38 205 20 42 42 20-42 18-20 42-18-42-42-18 42-20z"/><path d="m720 370 15 32 32 15-32 15-15 32-15-32-32-15 32-15z"/></g>
+</svg>
